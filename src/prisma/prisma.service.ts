@@ -1,5 +1,6 @@
 // src/prisma/prisma.service.ts
 
+import 'dotenv/config'
 import { Injectable, OnModuleInit, OnModuleDestroy } from '@nestjs/common'
 
 // ⚠️ Prisma 7 重大变化：
